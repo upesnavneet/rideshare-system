@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains Mapbox token)
+.env
+
+# Build outputs
+rider-app/build/
+driver-app/build/
+backend/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven wrapper (large jar)
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
